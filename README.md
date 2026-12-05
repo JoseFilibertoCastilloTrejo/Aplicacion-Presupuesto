@@ -1,365 +1,319 @@
-# Aplicacion-Presupuesto
- Duración: 2 horas
-03
-1. Toma la base del proyecto que se incluye en la sección Archivos adjuntos y ábrelo en Visual
-Studio Code.
-2. Recrea el contenido que se encuentra en la imagen maqueta.jpg en el archivo index.html
-del proyecto con las siguientes especificaciones:
-a. Crea la estructura de un archivo html
-b. Agrega la hoja de estilos “estilos.css” en el html
-c. Crea el cabecero con las siguientes instrucciones:
-Cabecero:
-• Crea un div en el que utilices la clase cabecero del css provisto.
-• Dentro de este, crea un div con la clase presupuesto.
-• Dentro de este, crea un div con la clase presupuesto_titulo y coloca la cadena
-“Presupuesto Disponible”.
-• A continuación, crea un div con la clase presupuesto_valor, si gustas, ponle +2,000.00.
-• Crea otro div con las clases presupuesto_ingreso y limpiarEstilos y, dentro de este div,
-crea dos div:
-• En el primero, coloca la clase presupuesto_ingreso--texto y coloca la palabra
-“Ingresos”.
-• En el siguiente div, coloca la clase derecha y crea nuevamente otros 2 div dentro de
-este:
-• En el primer div, coloca la clase presupuesto_ingreso—valor y colócale una
-cadena, por ejemplo, +4,000.00.
-• En el segundo div, colócale las clases presupuesto_ingreso--porcentaje y
-colócale solamente un espacio.
-• Crea un div con las clases presupuesto_egreso y limpiarEstilos y, dentro de
-este div, crea dos div:
-• En el primero, coloca la clase presupuesto_egreso--texto y coloca la palabra
-“Egresos” en el cuerpo del div.
-• En el siguiente div, coloca la clase derecha y limpiarEstilos. Dentro de este,
-crea nuevamente otros 2 div:
-• En el primero, coloca la clase presupuesto_egreso--valor. Colócale un
-valor cualquiera, por ejemplo, –1,900.00.
-• En el segundo, colócale la clase presupuesto_egreso—porcentaje. En el
-cuerpo del div, colócale 45 %, solo para que se pueda visualizar el resultado.
-Avance 1
-Consideraciones Proyecto semana 1
-Avance del proyecto semanal.
-(Colocar instrucciones y recomendaciones del Avance 1 para el proyecto final
-incluye temas 1 y 2)
-Programación con JavaScript I
-04
-Avance 1
-Form
-• Crea un formulario y asígnale el id forma.
-• Crea un div con la clase agregar.
-• Dentro de este, crea un div con la clase agregar_contenedor.
-• Dentro de este, crea un selector, 3 input y un botón con las siguientes características:
-• Al selector, agrégale la clase agregar_tipo y el id tipo.
-• Dentro de la clase, agrega dos opciones: la primera con el valor ingreso y ponla
-seleccionada por defecto. En el cuerpo de la opción, colócale el signo +.
-• La segunda opción tendrá el valor egreso y colócale el signo - en el cuerpo.
-• El primer input deberá ser de tipo texto y tener la clase agregar_descripcion. Como la
-descripción, colócale “Agregar Descripción” y el id descripcion.
-• El segundo input será de tipo numérico y con clase agregar_valor, colócale el valor por
-defecto valor y step any.
-• El botón tendrá la clase agregar_btn. Además, dentro del botón, crea un ícono con la
-etiqueta ion-icon con el nombre checkmark-circle-outline.
-Para que se pueda visualizar el ícono, agrega hasta el final del cuerpo (antes de la etiqueta
-</body>) una etiqueta script del tipo module y el source.
-https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js.
-Contenedor
-• Crea un div con las clases contenedor y limpiarEstilos.
-• Dentro de este, crea dos contenedores principales, uno con la clase ingreso y otro con la
-clase egreso.
-• Dentro del div ingreso, crea lo siguiente:
-• H2 clase ingreso_titulo y en el cuerpo la palabra Ingresos.
-• Un div con id lista-ingresos:
-• Dentro un div con las clases elemento y limpiarEstilos
-• Agrega dos divs:
-• El primero tendrá la clase elemento_descripcion y el contenido dirá “salario”.
-• El segundo tendrá las clases derecha y limpiarEstilos y tendrá dos div dentro del
-cuerpo:
-• El primero tendrá la clase elemento_valor y tendrá un valor, por ejemplo +2,200.00.
-• El segundo tendrá la clase elemento_eliminar y en el cuerpo tendrá un botón:
-• El botón tendrá la clase elemento_eliminar_btn
-• Dentro de este, crea un ícono ion-icon con el nombre close-circle-outline.
-Programación con JavaScript I
-Avance 1
-05
-• Crea otro div con las clases elemento y limpiarEstilos.
-• Agrega dos divs:
-• El primero tendrá la clase elemento_descripcion y el contenido dirá “Venta Coche”.
-• El segundo tendrá las clases derecha y limpiarEstilos y tendrá dos div dentro del
-cuerpo:
-• El primero tendrá la clase elemento_valor y tendrá un valor, por ejemplo,
-+1,500.00.
-• El segundo tendrá la clase elemento_eliminar y en el cuerpo tendrá un botón:
-• El botón tendrá la clase elemento_eliminar_btn.
-• Dentro del botón, crea un ícono ion-icon con el nombre close-circle-outline
-• Dentro del div con la clase egreso, crea lo siguiente:
-• H2 clase egreso_titulo y en el cuerpo la palabra “Egresos”.
-• Un div con id lista-egresos:
-• Dentro un div con las clases elemento y limpiarEstilos.
-• Agrega dos div:
-• El primero tendrá la clase elemento_descripcion y el contenido dirá, por
-ejemplo, “Renta departamento”.
-• El segundo tendrá las clases derecha y limpiarEstilos y tendrá tres div dentro
-del cuerpo:
-• El primero tendrá la clase elemento_valor y tendrá un valor, por ejemplo,
--900.00.
-• El segundo tendrá la clase elemento_porcentaje y ponle en el cuerpo, por
-ejemplo, 21 %.
-• El tercero tendrá la clase elemento_eliminar y en el cuerpo tendrá un botón:
-• El botón tendrá la clase elemento_eliminar_btn.
-• Dentro del botón, crea un ícono ion-icon con el nombre close-circle-outline.
-• Crea otro div con las clases elemento y limpiarEstilos.
-• Agrega dos divs:
-• El primero tendrá la clase elemento_descripcion y el contenido dirá “Ropa”.
-• El segundo tendrá las clases derecha y limpiarEstilos y tendrá tres div
-dentro del cuerpo:
-• El primero tendrá la clase elemento_valor y tendrá un valor, por
-ejemplo, -400.00.
-• El segundo tendrá la clase elemento_porcentaje y ponle en el cuerpo,
-por ejemplo, 9 %.
-• El tercero tendrá la clase elemento_eliminar y en el cuerpo tendrá un
-botón:
-• El botón tendrá la clase elemento_eliminar_btn.
-• Dentro del botón, crea un ícono ion-icon con el nombre
-close-circle-outline.
-Programación con JavaScript I
-06
-Con esto habrás terminado el maquetado de tu página web y tu página deberá lucir más o
-menos así:
-Aunque aún no luce exactamente como debería quedar, esas pequeñas diferencias las
-quitaremos con el código JavaScript.
-Avance 1
-En esta semana es importante validar que el aprendedor sepa utilizar HTML para poder
-crear las secciones solicitadas. Se sugiere poner especial atención en el uso de las etiquetas
-div y de los id en estas etiquetas para poder tener acceso a los elementos desde JavaScript.
-Haz notar al aprendedor la importancia del manejo de HTML y CSS para JavaScript.
-Se sugiere que se fomente el uso de GIT y que el aprendedor pueda manipularlo.
-Maestro:
-Asegúrate de tener instalado el plugin de Live server para que puedas visualizar los cambios
-realizados en el proyecto.
-Una vez que tengas todos tus cambios realizados, recuerda subirlos a tu repositorio GIT.
-Alumno:
-Consideraciones
-Programación con JavaScript I
-07
-Avance 2
-Duración: 2 horas
-Consideraciones Proyecto semana 2
-(Colocar instrucciones y recomendaciones del Avance 2 para el proyecto final,
-incluye hasta el tema 4)
-Avance del proyecto semanal.
-En este avance se van a crear las funciones que van a cargar dinámicamente los datos en el
-html. Dichas funciones son las que realizarán los cálculos de ingresos y egresos y las que van
-a dar formato a los números.
-• Crea la función cargarCabecero con las siguientes características:
-• Es una función flecha.
-• Crea una variable llamada presupuesto y asígnale el resultado de la resta de la función
-totalIngresos() menos el contenido de la función totalEgresos().
-• Crea una variable porcentajeEgreso y asígnale el resultado de la división de la función
-totalEgresos() entre el resultado de la función totalIngresos().
-• Como puedes ver, se requieren un par de funciones totalIngresos y totalEgresos, para ello,
-realiza lo siguiente:
-• Crea la función totalIngresos con estas características:
-• Defínela como función flecha.
-• Declara la variable totalIngresos e inicialízala en 0.
-• Itera el arreglo ingresos en un ciclo for of. Recuerda que es necesario declarar la
-variable ingreso para poder iterar.
-• Dentro del ciclo, a la variable totalIngreso, suma cada uno de los valores de los
-elementos del arreglo ingresos.
-• Cuando termine de iterar, regresa la variable totalIngreso.
-• Crea la función totalEgresos con estas características:
-• Defínela como una función flecha.
-• Dentro del cuerpo de la función, declara la variable totalEgreso e inicialízala en 0.
-• Con un ciclo for, itera para cada elemento egreso del arreglo egresos y súmalo a la
-variable totalEgreso.
-• Cuando termine de iterar, retorna la variable totalEgreso.
-• Para validar el funcionamiento de cargar cabecera, crea dos arreglos:
-Programación con JavaScript I
-08
-console.log(presupuesto);
-console.log(porcentajeEgreso);
-console.log(totalIngresos());
-console.log(totalEgresos());
-let egresos = {
-Renta: 900,
-Ropa: 400
-};
-let ingresos = {
-Quincena: 9000,
-Venta: 400
-};
-o Coloca las siguientes líneas en la función cargarCabecero:
-• El resultado de la prueba debería ser el siguiente:
-Programación con JavaScript I
-Avance 2
-• Ahora, es necesario darle formato a la moneda y al porcentaje. Para ello, crea dos
-funciones:
-• Crea la función formatoMoneda con las siguientes características:
-• Créala como función flecha.
-• Se debe recibir el valor que se requiere formatear.
-• Utiliza la función toLocaleString, especificando el idioma, y luego un arreglo
-indicando el estilo, que en este caso sería moneda, el tipo de moneda, en el que se
-sugiere pongas el valor MXN y mínimo de dígitos decimales igual a 2.
-• Crea la función formatoPorcentaje con las siguientes características:
-• Créala como función flecha.
-• Se debe recibir el valor que se requiere formatear.
-• Utiliza la función toLocaleString, especificando el idioma que se desea utilizar.
-Posteriormente, especifica un objeto en el que indiques el estilo, para este caso será
-percent y el mínimo de dígitos decimales igual a 2.
-• Aplica los formatos a las salidas de la consola y el resultado debería ser el siguiente:
-Posiblemente a algunos de los aprendedores les cueste trabajo utilizar las funciones flecha,
-por lo tanto, refuerza este tema.
-Maestro:
-Asegúrate de saber utilizar las funciones flecha, ya que son las más fáciles de utilizar en los
-proyectos.
+# Aplicación de Presupuesto — HTML y CSS
 
-Avance 3
-Duración: 2 horas
-Consideraciones Proyecto semana 3
-(Colocar instrucciones y recomendaciones del Avance 3 para el proyecto final,
-incluye hasta el tema 6))
-Avance del proyecto semanal.
-Programación con JavaScript I
-11
-Avance 3
-• Crea los arreglos que van a manejar los ingresos y los egresos de la aplicación
-(elimina los arreglos que se habían creado para poder realizar la prueba de las
-funciones). Para ello, define la variable ingresos y egresos fuera de toda función (al
-principio del archivo de ser posible) en el archivo app.js de la siguiente manera:
-• El objeto ingresos es un arreglo que instancia a la clase Ingreso y recibe como
-parámetros, a manera de ejemplo, los valores (‘Salario’, 20000) y (‘Venta auto’,
-50000).
-• La constante egresos es un arreglo que crea dos objetos del tipo Egreso y recibe
-como parámetros, a manera de ejemplo, los valores (‘Renta’, 4000) y (‘Ropa’, 800).
-• Modifica la clase totalIngresos y recorre el arreglo ingresos con un ciclo for of. Asigna a la
-variable totalIngresos la suma del valor del elemento ingreso.
-• Modifica la clase totalEgresos y recorre el arreglo egresos con un ciclo for of. Asigna a la
-variable totalEgreso la suma del valor del elemento ingreso.
-• Prueba nuevamente y valida que la salida de la instrucción cargarCabecero() sea la
-siguiente:
-• Utilizando el archivo Egreso.js, crea la clase Egreso, que es hija de la clase Dato:
-• Define una variable estática contadorEgresos inicializada en 0.
-• Crea el constructor que recibe los valores de descripcion y valor.
-• Inicializa el objeto de la clase padre, el cual recibe el valor de descripcion y valor.
-• Define el atributo _id y, para asignarle un valor, utiliza la variable estática. Para
-hacerlo, realiza un preincremento a la variable estática de la clase Egresos para
-asegurar que inicie en 1.
-• Crea el método get id, el cual va a regresar el valor de this._id, no agregues el
-método set, pues este valor no deberá ser modificado.
-Programación con JavaScript I
-Conforme a la planeación de tu clase, de ser posible, refuerza el concepto de clases y resalta
-la diferencia entre las funciones y las clases.
-Maestro:
-Asegúrate de comprender la diferencia entre clase y función y sigue los pequeños tips de
-nomenclatura indicados en la literatura. El test en la consola te puede ayudar para ver los
-resultados
+## 1. Objetivo
 
-14
-Ingresos:
-• Para cargar los ingresos dinámicamente, es necesario recorrer el arreglo ingresos. Para ello,
-crea la siguiente función:
-• Nómbrala cargarIngresos.
-• Debe ser una función tipo flecha.
-• Declara la variable vacía ingresosHTML.
-• Recorre el arreglo ingresos con un ciclo for of.
-• En el cuerpo del ciclo, concatena el resultado de una función llamada
-crearIngresoHTML y pásale como parámetro cada uno de los elementos del arreglo
-ingreso.
-• Una vez que termine el ciclo, recupera el elemento lista-ingresos a través de su id o
-asígnale el contenido de la variable ingresosHTML.
-• Como se desea que cada elemento generado por crearIngresoHTML cree dinámicamente
-el contenido del div lista-ingresos, debes crear todo el contenido html dentro de la función.
-Para lograrlo, haz lo siguiente:
-• Declara la función flecha crearIngresoHTML.
-• Pásale como parámetro ingreso.
-• Declara la variable ingresoHTML y asígnale, por medio de template string, el
-contenido del div lista-ingresos con los siguientes cambios:
-• En lugar de escribir una cadena en el div elemento-descripcion, toma el
-contenido de ingreso.descripcion.
-• En el contenido del div elemento-valor, asígnale el valor del elemento ingreso
-pasado por la función formatoMoneda.
-• En el ícono close-circle-outline, asígnale el evento onclick e iguálalo a la
-función elimiarIngreso y pásale como parámetro el id del elemento ingreso.
-• Retorna la cadena ingresoHTML.
-• Manda llamar esta función cargarIngresos() desde la función cargarApp().
-• Modifica tu arreglo ingresos (cambia valores y agrega un nuevo elemento al arreglo) y
-valida que se estén cargando correctamente los elementos en tu aplicación.
-Avance 4
-Programación con JavaScript I
-15
-Avance 4
-Egresos:
-• Para cargar los egresos dinámicamente, es necesario recorrer el arreglo egresos. Para ello,
-crea la siguiente función:
-• Nómbrala cargarEgresos.
-• Debe ser una función tipo flecha.
-• Declara la variable vacía egresosHTML.
-• Recorre el arreglo ingresos con un ciclo for of.
-• En el cuerpo del ciclo, concatena el resultado de una función llamada crearEgresoHTML
-y pásale como parámetro cada uno de los elementos del arreglo egreso.
-• Una vez que termine el ciclo, recupera el elemento lista-egresos a través de su id o
-asígnale el contenido de la variable egresosHTML.
-• Como se desea que cada elemento generado por crearEgresoHTML cree dinámicamente
-el contenido del div lista-ingresos, debes crear todo el contenido html dentro de la función.
-Para lograrlo, haz lo siguiente:
-• Declara la función flecha crearEgresoHTML.
-• Pásale como parámetro egreso.
-• Declara la variable egresoHTML y asígnale, por medio de template string, el contenido
-del div lista-egresos con los siguientes cambios:
-• En lugar de escribir una cadena en el div elemento-descripcion, toma el contenido
-de egreso.descripcion.
-• En el contenido del div elemento-valor, asígnale el valor del elemento egreso
-pasado por la función formatoMoneda.
-• En el ícono close-circle-outline, asígnale el evento onclick e iguálalo a la función
-eliminarEgreso y pásale como parámetro el id del elemento egreso.
-• Retorna la cadena egresoHTML.
-• Manda llamar a la función cargarEgresos() desde la función cargarApp().
-• Modifica tu arreglo egresos (cambia valores y agrega un nuevo elemento al arreglo) y
-valida que se estén cargando correctamente los elementos en tu aplicación.
-Programación con JavaScript I
-16
-Avance 4
-• Para programar la función eliminarEgreso llamada desde el evento onclick, realiza lo
-siguiente:
-• Define la función flecha.
-• Recibe el parámetro id.
-• En el cuerpo de la función, crea una variable llamada indiceEliminar y asígnale el
-método findIndex del arreglo egresos. En este método, obtén el índice del elemento
-que se desea eliminar, a través de una función flecha que pasa como parámetro. Lo
-que hace esa función es que cuando el id pasado como argumento coincide con el id
-del elemento egreso evaluado, regresa el id del elemento.
-• Utilizando el método splice del arreglo egresos, indícale que elimine el elemento
-contenido en la variable indiceEliminar y, como segundo parámetro, indícale que solo
-se desea eliminar 1 elemento.
-• Recarga el cabecero llamando a la función cargarCabecero() para que se realicen los
-cálculos con los elementos que queden en el arreglo egresos.
-• Recarga el arreglo de los egresos con la función cargarEgresos() para que se dibujen
-solo los elementos restantes del arreglo egresos.
-Una vez que ya estamos mostrando los datos dinámicamente en el cabecero, en la lista de
-ingresos y en la lista de los egresos, es momento de darle funcionalidad al formulario.
-• En el archivo html:
-• Agrega el evento onclick al botón con la clase agregar-btn.
-• Manda llamar a la función agregarDato().
-• Agrega el evento onsubmit, asignándole los valores “return false” al
-formulario con id forma.
-• En el archivo app.js:
-• Declara la función flecha agregarDato.
-• En la variable forma, recupera el formulario con id forma.
-• Recupera el tipo de select que seleccionó el usuario, asignando a la variable
-tipo el contenido del select con id tipo del formulario forma.
-• Recupera la descripción del formulario forma y asígnalo a la variable
-descripción.
-• Recupera el valor del formulario forma y asígnalo a la variable valor.
-• Valida que el valor de descripcion y de valor no estén vacíos. Si la condición se
-cumple:
-• Valida si el valor de tipo es igual a ingreso:
-• Agrega el valor de la descripcion y el valor al arreglo ingresos a través
-del método push e invocando a un nuevo objeto del tipo Ingreso.
-• Invoca a la función cargarCabecero y CargarIngreso.
-Ahora tu aplicación esta lista para que puedas probar toda su funcionalidad.
-Programación con JavaScript I
-17
-Avance 4
-En esta parte del proyecto se utilizan eventos y manejo del DOM, por tanto, asegúrate de
-que el aprendedor comprenda ambos conceptos y la diferencia entre ellos. Invítalo a que lea
-la bibliografía adicional.
-a) Importante: En la sesión sincrónica del tema 8 se deberá establecer que el aprendedor
-debe tener listo su proyecto para entregarlo en la semana 5. El proyecto se entregará por los
-medios indicados por el instructor.
+Reconstruir desde cero el archivo `index.html` de una aplicación de presupuesto personal utilizando el archivo `estilos.css` proporcionado. En esta etapa se desarrollará únicamente la estructura visual; no se implementarán cálculos ni operaciones de alta o eliminación mediante JavaScript.
+
+## 2. Referencia visual y estructura del proyecto
+
+La siguiente maqueta es el objetivo visual del ejercicio. Observa el cabecero con fondo geométrico y degradado, el formulario horizontal y las dos columnas de movimientos.
+
+![Maqueta de la aplicación de presupuesto](maqueta.png)
+
+La textura suministrada se utiliza como fondo repetido sobre el degradado definido en CSS:
+
+![Textura geométrica](css/fondo.png)
+
+La maqueta tiene 1185 × 752 píxeles; no es necesario fijar esas dimensiones en HTML.
+
+Organiza los archivos de la siguiente manera:
+
+```text
+Aplicacion_Presupuesto/
+    index.html
+    README.md
+    maqueta.png
+    css/
+        estilos.css
+        fondo.png
+```
+
+Utiliza el CSS adjunto (`estilos(1).css`) con el nombre `estilos.css`. Copia la imagen adjunta `fondo.png` dentro de `css/`, junto a `estilos.css`, porque la ruta `url(fondo.png)` se resuelve desde el archivo CSS. Coloca `maqueta.png` junto al README; es una referencia de diseño, no una imagen que deba insertarse en el HTML.
+
+## 3. Convenciones de desarrollo
+
+- Utiliza cuatro espacios por cada nivel de anidamiento.
+- Cierra cada etiqueta contenedora en el mismo nivel de indentación en que se abrió.
+- Respeta exactamente los nombres de las clases y los identificadores, incluyendo guiones y guiones bajos.
+- Conserva el archivo CSS sin modificaciones durante el ejercicio.
+- Los diagramas siguientes representan la jerarquía de elementos; no son código HTML para copiar directamente.
+
+## 4. Crear la estructura básica del HTML
+
+1. Crea el archivo `index.html`.
+2. Declara el tipo de documento HTML5 mediante `<!DOCTYPE html>`.
+3. Crea la etiqueta `html` con el atributo `lang="en"`, tal como aparece en el original. Para una página en español se recomienda `lang="es"`.
+4. Dentro de `head`, define la codificación UTF-8, la configuración viewport (`width=device-width, initial-scale=1.0`) y el título `Aplicacion Presupuesto. JS-I`.
+5. Enlaza el archivo CSS mediante una etiqueta `link` con `rel="stylesheet"` y `href="./css/estilos.css"`.
+6. Crea la etiqueta `body`, dentro de la cual se desarrollarán las secciones siguientes.
+
+```text
+html
+    head
+        meta (charset)
+        meta (viewport)
+        title
+        link (CSS)
+    body
+        Cabecero
+        Formulario
+        Contenedor de ingresos y egresos
+        script (Ionicons)
+```
+
+## 5. Crear el cabecero
+
+Dentro del cuerpo del documento, crea un `div` con la clase `cabecero`. Dentro de este, crea otro `div` con la clase `presupuesto`. Todos los elementos del resumen deben quedar dentro de `presupuesto`.
+
+### 5.1. Título y presupuesto disponible
+
+- Crea un `div` con la clase `presupuesto_titulo` y el texto `Presupuesto Disponible`.
+- A continuación, crea un `div` con la clase `presupuesto_valor` y el texto `2300,00 MXN`.
+
+### 5.2. Resumen de ingresos
+
+- Crea un `div` con las clases `presupuesto_ingreso limpiarEstilos`.
+    - Dentro de este, crea un `div` con la clase `presupuesto_ingreso--texto` y el texto `Ingresos`.
+    - Crea otro `div` con la clase `derecha`.
+        - Agrega un `div` con la clase `presupuesto_ingreso--valor` y el texto `3600,00 MXN`.
+        - Agrega un `div` vacío con la clase `presupuesto_ingreso--porcentaje`.
+
+### 5.3. Resumen de egresos
+
+- Crea un `div` con las clases `presupuesto_egreso limpiarEstilos`.
+    - Dentro de este, crea un `div` con la clase `presupuesto_egreso--texto` y el texto `Egresos`.
+    - Crea otro `div` con las clases `derecha limpiarEstilos`.
+        - Agrega un `div` con la clase `presupuesto_egreso--valor` y el texto `1300,00 MXN`.
+        - Agrega un `div` con la clase `presupuesto_egreso--porcentaje` y el texto `36.11%`.
+
+### 5.4. Jerarquía esperada
+
+```text
+body
+    div.cabecero
+        div.presupuesto
+            div.presupuesto_titulo
+            div.presupuesto_valor
+            div.presupuesto_ingreso.limpiarEstilos
+                div.presupuesto_ingreso--texto
+                div.derecha
+                    div.presupuesto_ingreso--valor
+                    div.presupuesto_ingreso--porcentaje
+            div.presupuesto_egreso.limpiarEstilos
+                div.presupuesto_egreso--texto
+                div.derecha.limpiarEstilos
+                    div.presupuesto_egreso--valor
+                    div.presupuesto_egreso--porcentaje
+```
+
+Cierra `presupuesto` y `cabecero` antes de comenzar el formulario.
+
+## 6. Crear el formulario de captura
+
+Crea una etiqueta `form` con el identificador `forma`. Dentro de ella, crea un `div` con la clase `agregar` y, dentro de este, otro `div` con la clase `agregar_contenedor`.
+
+Dentro de `agregar_contenedor`, agrega los cuatro controles siguientes en el orden indicado.
+
+### 6.1. Selector de tipo de movimiento
+
+Crea una etiqueta `select` con la clase `agregar_tipo` y el identificador `tipo`. Dentro del selector crea dos etiquetas `option`:
+
+| Texto visible | Atributo `value` | Selección inicial |
+| --- | --- | --- |
+| + | ingreso | `selected` |
+| - | egreso | No |
+
+### 6.2. Primer input: descripción
+
+Crea un `input` con los siguientes atributos:
+
+| Atributo | Valor |
+| --- | --- |
+| `type` | `text` |
+| `class` | `agregar_descripcion` |
+| `id` | `descripcion` |
+| `placeholder` | `Agregar Descripción` |
+
+### 6.3. Segundo input: valor
+
+Crea un `input` con los siguientes atributos:
+
+| Atributo | Valor |
+| --- | --- |
+| `type` | `number` |
+| `class` | `agregar_valor` |
+| `placeholder` | `Valor` |
+| `step` | `any` |
+
+`placeholder` muestra un texto de orientación, no un valor numérico inicial. `step="any"` permite números enteros y decimales.
+
+### 6.4. Botón de confirmación
+
+Crea una etiqueta `button` con la clase `agregar_btn`. Dentro del botón crea una etiqueta `ion-icon` con el atributo `name="checkmark-circle-outline"`.
+
+```html
+<button class="agregar_btn">
+    <ion-icon name="checkmark-circle-outline"></ion-icon>
+</button>
+```
+
+### 6.5. Jerarquía esperada
+
+```text
+form#forma
+    div.agregar
+        div.agregar_contenedor
+            select#tipo.agregar_tipo
+                option (ingreso)
+                option (egreso)
+            input#descripcion.agregar_descripcion
+            input.agregar_valor
+            button.agregar_btn
+                ion-icon
+```
+
+Cierra ambos `div` y después el formulario. El original contiene un selector, dos inputs y un botón. No agregues un tercer input si el objetivo es reproducirlo fielmente.
+
+## 7. Crear el contenedor de movimientos
+
+Después del formulario crea un `div` con las clases `contenedor limpiarEstilos`. Dentro de este se crearán dos columnas hermanas: ingresos y egresos.
+
+### 7.1. Columna de ingresos
+
+- Crea un `div` con la clase `ingreso`.
+    - Crea un encabezado `h2` con la clase `ingreso_titulo` y el texto `Ingresos`.
+    - Crea un `div` con el identificador `lista-ingresos`.
+        - Dentro de este crea un bloque por cada registro de la tabla siguiente.
+
+| Descripción | Importe |
+| --- | --- |
+| Salario | + 2100,00 MXN |
+| Venta coche | + 1500,00 MXN |
+
+Para cada registro:
+
+- Crea un `div` con las clases `elemento limpiarEstilos`.
+    - Crea un `div` con la clase `elemento_descripcion` y el texto correspondiente.
+    - Crea un `div` con las clases `derecha limpiarEstilos`.
+        - Crea un `div` con la clase `elemento_valor` y el importe correspondiente.
+        - Crea un `div` con la clase `elemento_eliminar`.
+            - Crea un `button` con la clase `elemento_eliminar--btn`.
+                - Dentro del botón crea un `ion-icon` con `name="close-circle-outline"`.
+
+Repite la estructura para Venta Coche sin cerrar `lista-ingresos` antes de terminar ambos registros.
+
+```text
+div.ingreso
+    h2.ingreso_titulo
+    div#lista-ingresos
+        div.elemento.limpiarEstilos (Salario)
+            div.elemento_descripcion
+            div.derecha.limpiarEstilos
+                div.elemento_valor
+                div.elemento_eliminar
+                    button.elemento_eliminar--btn
+                        ion-icon
+        div.elemento.limpiarEstilos (Venta Coche)
+            [Repetir la misma estructura interna]
+```
+
+### 7.2. Columna de egresos
+
+- Crea un `div` con la clase `egreso`, al mismo nivel que `ingreso`.
+    - Crea un encabezado `h2` con la clase `egreso_titulo` y el texto `Egresos`.
+    - Crea un `div` con el identificador `lista-egresos`.
+        - Dentro de este crea un bloque por cada registro de la tabla siguiente.
+
+| Descripción | Importe | Porcentaje |
+| --- | --- | --- |
+| Renta departamento | - 900,00 MXN | 69.23% |
+| Ropa | - 400,00 MXN | 30.77% |
+
+Para cada registro utiliza la misma estructura que en los ingresos, pero agrega un `div` con la clase `elemento_porcentaje` después de `elemento_valor` y antes de `elemento_eliminar`.
+
+```text
+div.egreso
+    h2.egreso_titulo
+    div#lista-egresos
+        div.elemento.limpiarEstilos (Renta departamento)
+            div.elemento_descripcion
+            div.derecha.limpiarEstilos
+                div.elemento_valor
+                div.elemento_porcentaje
+                div.elemento_eliminar
+                    button.elemento_eliminar--btn
+                        ion-icon
+        div.elemento.limpiarEstilos (Ropa)
+            [Repetir la misma estructura interna]
+```
+
+Cierra `lista-egresos`, `egreso` y finalmente el contenedor general.
+
+## 8. Incorporar Ionicons
+
+Antes de la etiqueta de cierre `</body>`, agrega el siguiente script:
+
+```html
+<script type="module" src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"></script>
+```
+
+La biblioteca requiere conexión a Internet para cargarse desde esa dirección. Finalmente, cierra `body` y `html`.
+
+## 9. Relación entre HTML y CSS
+
+| Clase CSS | Efecto esperado |
+| --- | --- |
+| `cabecero` | Fondo degradado y área superior del presupuesto. |
+| `presupuesto` | Centrado del resumen mediante posicionamiento absoluto. |
+| `presupuesto_ingreso` | Fondo turquesa. |
+| `presupuesto_egreso` | Fondo rojo. |
+| `derecha` | Alineación mediante `float: right`. |
+| `limpiarEstilos` | Limpieza de elementos flotantes mediante `::after`. |
+| `agregar_contenedor` | Centrado de los controles del formulario. |
+| `ingreso` / `egreso` | Distribución de las dos columnas. |
+| `elemento` | Separación y fondos alternados de los registros. |
+| `elemento_porcentaje` | Presentación del porcentaje de cada egreso. |
+| `elemento_eliminar--btn` | Botón oculto inicialmente, visible al pasar el cursor sobre el registro. |
+
+## 10. Validación final
+
+Abre `index.html` en el navegador, preferentemente mediante Live Server en VS Code si lo tienes instalado.
+
+- [ ] El CSS se carga correctamente.
+- [ ] Se observa el degradado rojo a morado con la textura geométrica.
+- [ ] Los importes y porcentajes coinciden con la maqueta y muestran MXN donde corresponde.
+- [ ] El título, presupuesto disponible y resúmenes aparecen dentro del cabecero.
+- [ ] El selector muestra `+` y `-`, con `+` seleccionado inicialmente.
+- [ ] El primer input muestra `Agregar Descripción`.
+- [ ] El segundo input muestra `Valor` y admite decimales.
+- [ ] El botón muestra el icono circular de confirmación.
+- [ ] Salario y Venta Coche aparecen en la columna de ingresos.
+- [ ] Renta departamento y Ropa aparecen en la columna de egresos.
+- [ ] Los porcentajes aparecen junto a los egresos.
+- [ ] Al pasar el cursor sobre un registro aparece su botón de eliminación.
+- [ ] Las etiquetas están correctamente cerradas y anidadas.
+
+## 11. Observaciones y alcance
+
+La maqueta y el HTML adjunto contienen importes diferentes. Para este ejercicio se adoptan los datos de la maqueta como referencia visual, manteniendo la estructura, clases e identificadores del HTML y CSS originales.
+
+| Concepto | HTML adjunto | Maqueta (objetivo) |
+| --- | --- | --- |
+| Disponible | +2,100.00 | 2300,00 MXN |
+| Ingresos | +4,000.00 | 3600,00 MXN |
+| Egresos | -1,900.00 | 1300,00 MXN |
+| Porcentaje general | 47.5% | 36.11% |
+| Salario | +2,200.00 | + 2100,00 MXN |
+| Venta coche | +1,500.00 | + 1500,00 MXN |
+| Renta departamento | -500.00 (21%) | - 900,00 MXN (69.23%) |
+| Ropa | -400.00 (9%) | - 400,00 MXN (30.77%) |
+
+Los valores de la maqueta son coherentes: 2100 + 1500 = 3600; 900 + 400 = 1300; 3600 − 1300 = 2300. El porcentaje general es 1300 / 3600 × 100; los porcentajes individuales son 900 / 1300 × 100 y 400 / 1300 × 100. En esta etapa se escriben como texto estático, sin programar los cálculos.
+
+La maqueta muestra el campo descripción enfocado y el botón de eliminación de Venta coche visible al pasar el cursor. Son estados visuales definidos por `:focus` y `:hover` en el CSS, no elementos adicionales. La tipografía y las dimensiones aparentes pueden variar según la fuente disponible y el zoom del navegador. No se ha comprobado una coincidencia píxel a píxel.
+
+El botón de confirmación no tiene un atributo `type` explícito en el original, por lo que dentro del formulario actúa como botón de envío. En una etapa posterior se podrá controlar el evento `submit` con JavaScript o utilizar `type="button"` según el diseño funcional.
+
+El CSS utiliza anchos fijos y no incluye reglas responsivas específicas. La adaptación a pantallas pequeñas queda fuera de esta etapa.
+
+**Resultado esperado:** una página HTML que reproduce la estructura visual del proyecto original y utiliza el CSS proporcionado, lista para incorporar la lógica de presupuesto en una etapa posterior.
