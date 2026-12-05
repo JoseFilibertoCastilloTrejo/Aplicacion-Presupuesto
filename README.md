@@ -275,45 +275,4 @@ La biblioteca requiere conexión a Internet para cargarse desde esa dirección. 
 | `elemento_porcentaje` | Presentación del porcentaje de cada egreso. |
 | `elemento_eliminar--btn` | Botón oculto inicialmente, visible al pasar el cursor sobre el registro. |
 
-## 10. Validación final
-
-Abre `index.html` en el navegador, preferentemente mediante Live Server en VS Code si lo tienes instalado.
-
-- [ ] El CSS se carga correctamente.
-- [ ] Se observa el degradado rojo a morado con la textura geométrica.
-- [ ] Los importes y porcentajes coinciden con la maqueta y muestran MXN donde corresponde.
-- [ ] El título, presupuesto disponible y resúmenes aparecen dentro del cabecero.
-- [ ] El selector muestra `+` y `-`, con `+` seleccionado inicialmente.
-- [ ] El primer input muestra `Agregar Descripción`.
-- [ ] El segundo input muestra `Valor` y admite decimales.
-- [ ] El botón muestra el icono circular de confirmación.
-- [ ] Salario y Venta Coche aparecen en la columna de ingresos.
-- [ ] Renta departamento y Ropa aparecen en la columna de egresos.
-- [ ] Los porcentajes aparecen junto a los egresos.
-- [ ] Al pasar el cursor sobre un registro aparece su botón de eliminación.
-- [ ] Las etiquetas están correctamente cerradas y anidadas.
-
-## 11. Observaciones y alcance
-
-La maqueta y el HTML adjunto contienen importes diferentes. Para este ejercicio se adoptan los datos de la maqueta como referencia visual, manteniendo la estructura, clases e identificadores del HTML y CSS originales.
-
-| Concepto | HTML adjunto | Maqueta (objetivo) |
-| --- | --- | --- |
-| Disponible | +2,100.00 | 2300,00 MXN |
-| Ingresos | +4,000.00 | 3600,00 MXN |
-| Egresos | -1,900.00 | 1300,00 MXN |
-| Porcentaje general | 47.5% | 36.11% |
-| Salario | +2,200.00 | + 2100,00 MXN |
-| Venta coche | +1,500.00 | + 1500,00 MXN |
-| Renta departamento | -500.00 (21%) | - 900,00 MXN (69.23%) |
-| Ropa | -400.00 (9%) | - 400,00 MXN (30.77%) |
-
-Los valores de la maqueta son coherentes: 2100 + 1500 = 3600; 900 + 400 = 1300; 3600 − 1300 = 2300. El porcentaje general es 1300 / 3600 × 100; los porcentajes individuales son 900 / 1300 × 100 y 400 / 1300 × 100. En esta etapa se escriben como texto estático, sin programar los cálculos.
-
-La maqueta muestra el campo descripción enfocado y el botón de eliminación de Venta coche visible al pasar el cursor. Son estados visuales definidos por `:focus` y `:hover` en el CSS, no elementos adicionales. La tipografía y las dimensiones aparentes pueden variar según la fuente disponible y el zoom del navegador. No se ha comprobado una coincidencia píxel a píxel.
-
-El botón de confirmación no tiene un atributo `type` explícito en el original, por lo que dentro del formulario actúa como botón de envío. En una etapa posterior se podrá controlar el evento `submit` con JavaScript o utilizar `type="button"` según el diseño funcional.
-
-El CSS utiliza anchos fijos y no incluye reglas responsivas específicas. La adaptación a pantallas pequeñas queda fuera de esta etapa.
-
-**Resultado esperado:** una página HTML que reproduce la estructura visual del proyecto original y utiliza el CSS proporcionado, lista para incorporar la lógica de presupuesto en una etapa posterior.
+ 
