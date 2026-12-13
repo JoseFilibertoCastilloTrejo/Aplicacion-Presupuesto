@@ -276,3 +276,146 @@ La biblioteca requiere conexión a Internet para cargarse desde esa dirección. 
 | `elemento_eliminar--btn` | Botón oculto inicialmente, visible al pasar el cursor sobre el registro. |
 
  
+
+
+# Proyecto final — Semana 2
+
+## Avance 2 | Programación con JavaScript I
+
+### 1. Objetivo
+
+Crear las funciones que cargarán dinámicamente los datos en el HTML, calcularán los ingresos y egresos y darán formato a los valores numéricos. Este avance comprende hasta el tema 4.
+
+### 2. Función `cargarCabecero`
+
+- Definirla como función flecha.
+
+- Declarar `presupuesto` y asignarle `totalIngresos() - totalEgresos()`.
+
+- Declarar `porcentajeEgreso` y asignarle `totalEgresos() / totalIngresos()`.
+
+### 3. Función `totalIngresos`
+
+- Definirla como función flecha.
+
+- Declarar la variable acumuladora `totalIngreso` e inicializarla en 0.
+
+- Recorrer los valores de `ingresos` mediante un ciclo `for...of`, declarando la variable `ingreso`.
+
+- Sumar cada valor al acumulador `totalIngreso`.
+
+- Retornar `totalIngreso` al finalizar el ciclo.
+
+### 4. Función `totalEgresos`
+
+- Definirla como función flecha.
+
+- Declarar la variable acumuladora `totalEgreso` e inicializarla en 0.
+
+- Recorrer los valores de `egresos` mediante un ciclo y sumar cada `egreso` al acumulador.
+
+- Retornar `totalEgreso` al finalizar el ciclo.
+
+### 5. Validación de los cálculos
+
+Utilizar los siguientes datos de prueba:
+
+```javascript
+
+let egresos = {
+
+    Renta: 900,
+
+    Ropa: 400
+
+};
+
+let ingresos = {
+
+    Quincena: 9000,
+
+    Venta: 400
+
+};
+
+```
+
+Agregar las siguientes instrucciones dentro de `cargarCabecero`:
+
+```javascript
+
+console.log(presupuesto);
+
+console.log(porcentajeEgreso);
+
+console.log(totalIngresos());
+
+console.log(totalEgresos());
+
+```
+
+Resultado esperado (calculado a partir de los datos de prueba):
+
+```text
+
+8100
+
+0.13829787234042552
+
+9400
+
+1300
+
+```
+
+### 6. Función `formatoMoneda`
+
+- Definirla como función flecha.
+
+- Recibir el valor numérico que se desea formatear.
+
+- Utilizar `toLocaleString()` indicando el idioma y un objeto de configuración.
+
+- Establecer `style: "currency"`, `currency: "MXN"` y `minimumFractionDigits: 2`.
+
+### 7. Función `formatoPorcentaje`
+
+- Definirla como función flecha.
+
+- Recibir el valor numérico que se desea formatear.
+
+- Utilizar `toLocaleString()` indicando el idioma y un objeto de configuración.
+
+- Establecer `style: "percent"` y `minimumFractionDigits: 2`.
+
+### 8. Validación del formato
+
+Aplicar las funciones de formato a las salidas de la consola. Ejemplo de resultado esperado con la configuración regional `es-MX`:
+
+```text
+
+Presupuesto: $8,100.00
+
+Porcentaje de Egresos: 13.83%
+
+Total Ingresos: $9,400.00
+
+Total Egresos: $1,300.00
+
+```
+
+### 9. Recomendaciones
+
+- Reforzar el uso de funciones flecha antes de continuar con el proyecto.
+
+- Asegurarse de comprender su sintaxis y aplicación.
+
+### 10. Notas técnicas sobre las instrucciones originales
+
+- Los datos de prueba son objetos, no arreglos. Para recorrer sus valores con `for...of`, se puede utilizar `Object.values()`.
+
+- Se unificó el nombre del acumulador de ingresos como `totalIngreso` para mantener consistencia con las instrucciones del ciclo y el retorno.
+
+- El segundo argumento de `toLocaleString()` es un objeto de configuración, no un arreglo.
+
+Realiza esto en el archivo APP.JS siguiendo las instrucciones y ejemplos proporcionados en este documento.  
